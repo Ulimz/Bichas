@@ -1,0 +1,12 @@
+# Archivos con claves o contraseñas: nunca subirlos a GitHub
+.env
+.env.*
+!.env.example
+
+# Otros archivos que no deben subirse
+*.pem
+*.key
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
